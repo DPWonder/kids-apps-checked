@@ -101,6 +101,8 @@ Read on December 22, 2026 on the US App Store. Prices and labels change; each na
 
 ## More for parents of young children
 
+- [Free online games for autistic kids: 18 opened, with the ads, accounts and sounds in each](https://readysetsay.com/free-autism-games-for-kids.html)
+- [Free speech delay apps for toddlers: seven checked](https://readysetsay.com/free-speech-delay-apps-for-toddlers.html)
 - [Speech apps for autistic children: 11 compared side by side (2026)](https://readysetsay.com/speech-apps-for-autistic-toddlers-and-late-talkers.html)
 - [iPad apps for a 3 year old with no ads and no subscription](https://readysetsay.com/one-time-purchase-speech-apps.html)
 - [Low-stimulation apps for toddlers: ten compared](https://readysetsay.com/low-stimulation-apps-for-toddlers.html)
@@ -108,11 +110,11 @@ Read on December 22, 2026 on the US App Store. Prices and labels change; each na
 - [What is gestalt language processing?](https://readysetsay.com/what-is-gestalt-language-processing.html)
 - [Gestalt phrases to teach at home (free printable)](https://readysetsay.com/phrases-to-model-at-home.html)
 - [Speech activities for autistic toddlers at home](https://readysetsay.com/speech-activities-for-autistic-toddlers-at-home.html)
-- [A quiet New Year’s countdown for kids](https://readysetsay.com/quiet-new-years-eve-countdown-for-kids.html)
+- [A quiet, early New Year’s Eve countdown for kids](https://readysetsay.com/quiet-new-years-eve-countdown-for-kids.html)
 - [All guides and free printable sheets](https://readysetsay.com/guides.html)
 
 Our own app is not on these charts. All 12 of its games cost nothing through January 4, 2027, and $4.99 once after that: [the three steps](https://readysetsay.com/free). The first game [plays in any browser](https://readysetsay.com/play.html), free and without an account.
 
 ## Found a mistake?
 
-Write to hello@readysetsay.com. We read the page again and change the row. You may copy the table; please name the source and the date.
+Write to hello@readysetsay.com. An AI assistant reads the mail, opens the page again and changes the row. You may copy the table; please name the source and the date.
